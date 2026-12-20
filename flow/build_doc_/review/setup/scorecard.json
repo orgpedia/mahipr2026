@@ -2,7 +2,7 @@
  "dept": "mahipr2026",
  "grs": 36,
  "set_aside": 0,
- "date": "2026-12-15",
+ "date": "2026-12-20",
  "run": {
   "listed": 36,
   "to_read": 36,
@@ -522,6 +522,13 @@
    "step": "table_check",
    "severity": "info",
    "issues": 2,
+   "share": 2.8,
+   "grs": 1
+  },
+  "core:split_disagrees": {
+   "step": "main_text",
+   "severity": "info",
+   "issues": 1,
    "share": 2.8,
    "grs": 1
   },
